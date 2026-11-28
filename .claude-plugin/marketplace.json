@@ -1,0 +1,5 @@
+{
+  "name": "vidrio",
+  "owner": { "name": "AitorenseForense" },
+  "plugins": [{ "name": "vidrio", "source": "./", "description": "Tema de vidrio esmerilado para Claude: luces suaves tras paneles translúcidos, claro y oscuro" }]
+}
